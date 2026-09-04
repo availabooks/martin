@@ -5,5 +5,62 @@
   ],
   "appSlug": "martin",
   "pagesProjectName": "book-martin",
-  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee"
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "system": "dev",
+  "versions": {
+    "default": {
+      "chapters": [
+        {
+          "id": "title-and-preface",
+          "title": "Title Page &amp; Preface",
+          "filename": "1.html"
+        },
+        {
+          "id": "chapter-i",
+          "title": "Introductory",
+          "filename": "2.html"
+        },
+        {
+          "id": "chapter-ii",
+          "title": "Campaign of 1776",
+          "filename": "3.html"
+        },
+        {
+          "id": "chapter-iii",
+          "title": "Campaign of 1777",
+          "filename": "4.html"
+        },
+        {
+          "id": "chapter-iv",
+          "title": "Campaign of 1778",
+          "filename": "5.html"
+        },
+        {
+          "id": "chapter-v",
+          "title": "Campaign of 1779",
+          "filename": "6.html"
+        },
+        {
+          "id": "chapter-vi",
+          "title": "Campaign of 1780",
+          "filename": "7.html"
+        },
+        {
+          "id": "chapter-vii",
+          "title": "Campaign of 1781",
+          "filename": "8.html"
+        },
+        {
+          "id": "chapter-viii",
+          "title": "Campaign of 1782",
+          "filename": "9.html"
+        },
+        {
+          "id": "chapter-ix",
+          "title": "Campaign of 1783",
+          "filename": "10.html"
+        }
+      ]
+    }
+  }
 }
